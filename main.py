@@ -13,6 +13,7 @@ def y():
             pyautogui.press(r)
         except pyautogui.FailSafeException:
             print("Fail-safe triggered")
+            
  
 y()
  
